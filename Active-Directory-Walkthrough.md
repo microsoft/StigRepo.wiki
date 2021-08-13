@@ -7,13 +7,18 @@
 - Windows Remote Management (WinRM) connectivity/permissions to target systems 
 
 ### Command List
-Below is a list of all of the commands provided within this guide to build your STIG Repository.
+Below is a list of all of the commands provided within this guide to build and maintain your STIG Repository. For more more detailed explanations for each of these commands, run **Get-Help <My-Command> -Detailed**. 
+- Install-Module -Name "StigRepo"
+- Initialize-StigRepo
 - New-SystemData
 - Start-DscBuild
 - Set-WinRMConfig
 - Sync-DscModules
 - Get-StigChecklists
 - Update-StigRepo
+
+## Step-By-Step Walkthrough
+
 ### Step 1: Install the StigRepo Module
 Install the StigRepo module from the Powershell gallery onto the local system:
 - Install-Module StigRepo

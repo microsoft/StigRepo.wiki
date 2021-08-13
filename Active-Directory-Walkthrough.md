@@ -1,6 +1,6 @@
 # Getting Started with Active Directory
 
-### Prerequisites
+**Prerequisites**
 
 - Must be executed from an internet-connected system to install module dependencies or required modules must be installed manually 
 - For On-Prem Active Directory environments, StigRepo must be executed from a system with the Active Directory/RSAT Tools installed.

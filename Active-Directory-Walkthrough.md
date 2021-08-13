@@ -1,11 +1,19 @@
 # Getting Started with Active Directory
 
-**Prerequisites**
+### Prerequisites
 - Must be executed from an internet-connected system to install module dependencies or required modules must be installed manually 
 - Local system must have Active Directory/RSAT Tools installed.
 - Powershell Version 5.1 or greater
 - Windows Remote Management (WinRM) connectivity/permissions to target systems 
 
+### Command List
+Below is a list of all of the commands provided within this guide to build your STIG Repository.
+- New-SystemData
+- Start-DscBuild
+- Set-WinRMConfig
+- Sync-DscModules
+- Get-StigChecklists
+- Update-StigRepo
 ### Step 1: Install the StigRepo Module
 
 Run the command below to install the StigRepo module from the Powershell gallery onto the local system:
@@ -52,15 +60,4 @@ Enforce STIG compliance across all target systems. This command is built-in to D
 You'll need to ensure that your repository keeps up with DISA's quarterly STIG releases by updating the PowerSTIG module and it's dependencies. Running "Update-StigRepo" as new versions of PowerSTIG are released will ensure that your systems are fully up-to-date with the latest STIG requirements released by DISA.
 
 Update PowerSTIG and dependent DSC modules to the latest version and generate new STIG data files. 
-- Update-StigRepo
-
-### Command List
-
-Below is a list of all of the commands provided within this guide to build your STIG Repository.
-
-- New-SystemData
-- Start-DscBuild
-- Set-WinRMConfig
-- Sync-DscModules
-- Get-StigChecklists
 - Update-StigRepo

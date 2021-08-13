@@ -1,4 +1,4 @@
-# StigRepo
+# Navigation
 
 * [Overview](https://github.com/microsoft/StigRepo/wiki)
 * [Get Started](https://github.com/microsoft/StigRepo/wiki/Getting-Started)

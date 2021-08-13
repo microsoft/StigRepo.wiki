@@ -1,5 +1,3 @@
-#Getting Started
-
 ## Get Started with STIG Repo
 
 ### On-Prem Active Directory Environments

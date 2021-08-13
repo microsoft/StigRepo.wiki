@@ -1,4 +1,4 @@
-# Getting Started with Active Directory
+# Getting Started with Active Directory Environments
 
 This guide provides step-by-step guidance for configuring your Active Directory STIG Repository.
 
@@ -63,3 +63,8 @@ You'll need to ensure that your repository keeps up with DISA's quarterly STIG r
 
 Update PowerSTIG and dependent DSC modules to the latest version and generate new STIG data files. 
 - Update-StigRepo
+
+# Additional Resources
+
+- [PowerSTIG Wiki](https://github.com/microsoft/PowerStig/wiki)
+- [PowerSTIG Coverage Summary](https://github.com/Microsoft/PowerStig/wiki/StigCoverageSummary)

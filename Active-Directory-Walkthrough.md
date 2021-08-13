@@ -15,24 +15,19 @@ Below is a list of all of the commands provided within this guide to build your 
 - Get-StigChecklists
 - Update-StigRepo
 ### Step 1: Install the StigRepo Module
-
-Run the command below to install the StigRepo module from the Powershell gallery onto the local system:
+Install the StigRepo module from the Powershell gallery onto the local system:
 - Install-Module StigRepo
 
 ### Step 2: Build the STIG Repository
-
 The commands provided below will establish your STIG repository by initializing the repository structure, identifying systems and which STIGs are applicable to them, and generating the artifacts that Desired State Configuration needs to configure/audit systems for STIG compliance. 
 
 Initialize the STIG Repository and install DSC/PowerSTIG module dependencies by running the command below:
-
 - Initialize-StigRepo -RootPath <Your\Repo\Path>
 
 Scan the Active Directory Environment and identify target systems, determine applicable STIG requirements, and generate configuration data for each system that is identified. System data is stored in the *Systems* folder with a child folder created for each Organization Unit that is identified during the System Data build.
-
 - New-SystemData
 
 Generate compiled PowerSTIG Configurations/MOFs from System Data files. This command takes of the applicable STIG configuration and combines them into a single, customized STIG configuration for each system. 
-
 - Start-DscBuild
 
 ### Step 3: Configure your target machines

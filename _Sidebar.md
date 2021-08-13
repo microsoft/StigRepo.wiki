@@ -1,6 +1,6 @@
 # StigRepo
 
 * [Home](https://github.com/microsoft/StigRepo/wiki)
-* [Get Started][https://github.com/microsoft/StigRepo/wiki/Getting-Started]
-  * [Active Directory Environments][https://github.com/microsoft/StigRepo/wiki/Active-Directory-Walkthrough]
-  * [Azure Environments][https://github.com/microsoft/StigRepo/wiki/Azure-Walkthrough]
+* [Get Started](https://github.com/microsoft/StigRepo/wiki/Getting-Started)
+  * [Active Directory Environments](https://github.com/microsoft/StigRepo/wiki/Active-Directory-Walkthrough)
+  * [Azure Environments](https://github.com/microsoft/StigRepo/wiki/Azure-Walkthrough)

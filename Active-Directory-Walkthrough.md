@@ -1,10 +1,6 @@
 # Getting Started with Active Directory
 
-### Prerequisites
-- Must be executed from an internet-connected system to install module dependencies or required modules must be installed manually 
-- Local system must have Active Directory/RSAT Tools installed.
-- Powershell Version 5.1 or greater
-- Windows Remote Management (WinRM) connectivity/permissions to target systems 
+This guide provides step-by-step guidance for configuring your Active Directory STIG Repository.
 
 ### Command List
 Below is a list of all of the commands provided within this guide to build and maintain your STIG Repository. For more more detailed explanations for each of these commands, run **Get-Help <My-Command> -Detailed**. 
@@ -16,6 +12,12 @@ Below is a list of all of the commands provided within this guide to build and m
 - Sync-DscModules
 - Get-StigChecklists
 - Update-StigRepo
+
+### Prerequisites
+- Must be executed from an internet-connected system to install module dependencies or required modules must be installed manually 
+- Local system must have Active Directory/RSAT Tools installed.
+- Powershell Version 5.1 or greater
+- Windows Remote Management (WinRM) connectivity/permissions to target systems 
 
 ## Step-By-Step Walkthrough
 

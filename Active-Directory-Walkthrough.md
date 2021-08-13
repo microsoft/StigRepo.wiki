@@ -44,12 +44,23 @@ Now that your target systems are configured and ready, we can start auditting an
 Audit STIG compliance and generate STIG Checklists for all target systems
 - Get-StigChecklists
 
-Enforce STIG compliance across all target systems
-Start-DscConfiguration -Path "C:\StigRepository\Artifacts\Mofs" -Force
+Enforce STIG compliance across all target systems. This command is built-in to Desired State Configuration and is not specific to StigRepo.
+- Start-DscConfiguration -Path "C:\StigRepository\Artifacts\Mofs" -Force
 
 ### Step 5: Maintain your STIG Repository
 
 You'll need to ensure that your repository keeps up with DISA's quarterly STIG releases by updating the PowerSTIG module and it's dependencies. Running "Update-StigRepo" as new versions of PowerSTIG are released will ensure that your systems are fully up-to-date with the latest STIG requirements released by DISA.
 
 Update PowerSTIG and dependent DSC modules to the latest version and generate new STIG data files. 
-Update-StigRepo
+- Update-StigRepo
+
+### Command List
+
+Below is a list of all of the commands provided within this guide to build your STIG Repository.
+
+- New-SystemData
+- Start-DscBuild
+- Set-WinRMConfig
+- Sync-DscModules
+- Get-StigChecklists
+- Update-StigRepo

@@ -1,6 +1,4 @@
-## Get Started with STIG Repo
-
-### On-Prem Active Directory Environments
+## On-Prem Active Directory Environments
 
 **Prerequisites**
 - Must be executed from an internet-connected system to install module dependencies or required modules must be installed manually 
